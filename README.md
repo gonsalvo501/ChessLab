@@ -2,7 +2,7 @@
 
 Aplicación web de estudio y análisis de ajedrez que corre directamente en el navegador con un libro de aperturas en español y Stockfish 19 en WebAssembly.
 
-Web pública: https://sanjurjogon-crypto.github.io/ChessLab/
+Web pública: https://gonsalvo501.github.io/ChessLab/
 
 ## Qué incluye
 
