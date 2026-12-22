@@ -12,6 +12,7 @@
     <meta name="theme-color" content="#1d5c46" />
     <link rel="canonical" href="https://gonsalvo501.github.io/ChessLab/" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
@@ -22,13 +23,17 @@
       content="Tablero interactivo, libro de aperturas en español y motor Stockfish 19 en WebAssembly. Todo corre en tu propio navegador."
     />
     <meta property="og:url" content="https://gonsalvo501.github.io/ChessLab/" />
+    <meta property="og:image" content="https://gonsalvo501.github.io/ChessLab/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="ChessLab — Análisis de ajedrez en tu navegador" />
     <meta
       name="twitter:description"
       content="Estudia aperturas, calcula las tres mejores variantes y revisa partidas en formato FEN o PGN con Stockfish 19 local."
     />
+    <meta name="twitter:image" content="https://gonsalvo501.github.io/ChessLab/og-image.png" />
 
     <script type="application/ld+json">
       {
@@ -70,6 +75,7 @@
       </a>
 
       <div class="header-right">
+        <a href="./aperturas/" class="nav-link">Aperturas</a>
         <a href="#como-funciona" class="nav-link">Cómo funciona</a>
         <div class="engine-status" id="engineStatus" role="status" aria-live="polite">
           <span class="status-dot loading" id="engineDot" aria-hidden="true"></span>
@@ -271,6 +277,21 @@
             y <kbd>Ctrl+Z</kbd> para deshacer.
           </p>
         </div>
+      </div>
+
+      <div class="guides-strip">
+        <h2>Guías de aperturas en español</h2>
+        <nav class="guides-links" aria-label="Guías de aperturas">
+          <a href="./aperturas/apertura-italiana.html">Apertura Italiana</a>
+          <a href="./aperturas/apertura-espanola.html">Apertura Española (Ruy López)</a>
+          <a href="./aperturas/defensa-siciliana.html">Defensa Siciliana</a>
+          <a href="./aperturas/gambito-de-dama.html">Gambito de Dama</a>
+          <a href="./aperturas/defensa-francesa.html">Defensa Francesa</a>
+          <a href="./aperturas/defensa-caro-kann.html">Defensa Caro-Kann</a>
+          <a href="./aperturas/sistema-londres.html">Sistema Londres</a>
+          <a href="./aperturas/defensa-india-de-rey.html">Defensa India de Rey</a>
+          <a href="./aperturas/" class="guides-all">Ver índice completo</a>
+        </nav>
       </div>
     </section>
 

@@ -3,6 +3,7 @@
 Aplicación web de estudio y análisis de ajedrez que corre directamente en el navegador con un libro de aperturas en español y Stockfish 19 en WebAssembly.
 
 Web pública: https://gonsalvo501.github.io/ChessLab/
+Guías de aperturas: https://gonsalvo501.github.io/ChessLab/aperturas/
 
 ## Qué incluye
 

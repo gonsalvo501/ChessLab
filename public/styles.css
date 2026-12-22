@@ -945,6 +945,44 @@ body {
   max-width: 62ch;
 }
 
+.guides-strip {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.guides-strip h2 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.guides-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.guides-links a {
+  font-size: 0.88rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 2px;
+}
+
+.guides-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.guides-links a.guides-all {
+  color: var(--accent);
+  font-weight: 600;
+  border-bottom-color: transparent;
+}
+
 kbd {
   font-family: var(--font-mono);
   font-size: 0.78em;

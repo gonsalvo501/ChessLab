@@ -1078,6 +1078,53 @@ window.addEventListener("keydown", (e) => {
   }
 });
 
-// Arranque inicial
+// Carga opcional por URL (?moves=e4,e5,Nf3 o ?fen=...) para enlazar desde las guías de aperturas
+function loadInitialPositionFromQuery() {
+  const params = new URLSearchParams(window.location.search);
+  const movesParam = params.get("moves");
+  const fenParam = params.get("fen");
+  const roleParam = params.get("role");
+
+  if (roleParam === "w" || roleParam === "b" || roleParam === "both") {
+    state.role = roleParam;
+    dom.roleButtons.forEach((b) => b.classList.toggle("active", b.dataset.role === roleParam));
+    if (roleParam === "b") state.flipped = true;
+    if (roleParam === "w") state.flipped = false;
+  }
+
+  if (movesParam) {
+    const candidate = new Chess();
+    const fens = [candidate.fen()];
+    const list = movesParam.split(",").map((s) => s.trim()).filter(Boolean);
+    for (const raw of list) {
+      const m = parseAndTestMove(candidate, raw);
+      if (!m) break;
+      candidate.move({ from: m.from, to: m.to, promotion: m.promotion });
+      fens.push(candidate.fen());
+    }
+    const verbose = candidate.history({ verbose: true });
+    if (verbose.length > 0) {
+      state.game = candidate;
+      state.fenHistory = fens;
+      state.lastMove = { from: verbose[verbose.length - 1].from, to: verbose[verbose.length - 1].to };
+      const opening = detectOpeningName(state.fenHistory);
+      if (opening) setFeedback(`Posición cargada: ${opening}.`, "ok");
+      return;
+    }
+  }
+
+  if (fenParam) {
+    try {
+      const candidate = new Chess(fenParam);
+      state.game = candidate;
+      state.fenHistory = [candidate.fen()];
+      setFeedback("Posición FEN cargada.", "ok");
+    } catch {
+      // Ignorar FEN inválido en la URL y mantener la posición inicial.
+    }
+  }
+}
+
+loadInitialPositionFromQuery();
 renderAll();
 engine.init();

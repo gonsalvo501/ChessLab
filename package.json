@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
+    "guides": "node scripts/generate-guides.js",
     "build": "node scripts/build-pages.js"
   },
   "dependencies": {

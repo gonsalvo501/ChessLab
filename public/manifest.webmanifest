@@ -1,0 +1,18 @@
+{
+  "name": "ChessLab",
+  "short_name": "ChessLab",
+  "description": "Análisis de ajedrez y aperturas en español con Stockfish 19 en el navegador.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef0ec",
+  "theme_color": "#1d5c46",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
