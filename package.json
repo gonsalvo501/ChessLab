@@ -1,0 +1,14 @@
+{
+  "name": "chesslab",
+  "version": "2.0.0",
+  "description": "ChessLab: análisis de ajedrez y aperturas en el navegador con Stockfish 19 WASM.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/build-pages.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "stockfish": "^19.0.2"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanjurjogon-crypto.github.io/ChessLab/sitemap.xml
