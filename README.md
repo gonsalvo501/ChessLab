@@ -29,4 +29,12 @@ Abre `http://127.0.0.1:3000`. En local, `server.js` añade las cabeceras `COOP/C
 npm run build
 ```
 
-Genera `dist/` con `chess.js` y `stockfish-19-lite-single.{js,wasm}` (~1,8 MB). Cada push a `main` despliega automáticamente la web en GitHub Pages mediante `.github/workflows/deploy-pages.yml`.
+Genera `dist/` con `chess.js`, `stockfish-19-lite-single.{js,wasm}` y `stockfish-19-lite.{js,wasm}` (multihilo para Cloudflare Pages mediante `_headers`). Cada push a `main` despliega automáticamente la web en GitHub Pages mediante `.github/workflows/deploy-pages.yml`.
+
+## Migrar a dominio propio (Cloudflare Pages)
+
+```bash
+npm run set-domain -- https://tudominio.es
+```
+
+Actualiza `canonical`, Open Graph, `robots.txt`, las guías de aperturas, `sitemap.xml` y recompila `dist/`. Después conecta el repo en Cloudflare Pages (`npm run build`, carpeta de salida `dist`).

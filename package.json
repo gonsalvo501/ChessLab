@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node server.js",
     "guides": "node scripts/generate-guides.js",
-    "build": "node scripts/build-pages.js"
+    "build": "node scripts/build-pages.js",
+    "set-domain": "node scripts/set-domain.js"
   },
   "dependencies": {
     "chess.js": "^1.4.0",

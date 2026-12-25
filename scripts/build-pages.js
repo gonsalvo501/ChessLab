@@ -12,6 +12,8 @@ const stockfishBinDir = path.join(root, "node_modules", "stockfish", "bin");
 const stockfishFiles = [
   "stockfish-19-lite-single.js",
   "stockfish-19-lite-single.wasm",
+  "stockfish-19-lite.js",
+  "stockfish-19-lite.wasm",
 ];
 
 fs.rmSync(distDir, { recursive: true, force: true });
